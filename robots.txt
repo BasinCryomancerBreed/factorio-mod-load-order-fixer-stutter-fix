@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://basincryomancerbreed.github.io/factorio-mod-load-order-fixer-stutter-fix/sitemap.xml
